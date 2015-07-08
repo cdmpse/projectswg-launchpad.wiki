@@ -3,8 +3,8 @@ Welcome to the ProjectSWG Launchpad wiki!
 
 ### Sound Effects ###
 
-main_button
-cancel_button
-setup_button
-play_button
-update_button
+1. main_button
+2. cancel_button
+3. setup_button
+4. play_button
+5, update_button
