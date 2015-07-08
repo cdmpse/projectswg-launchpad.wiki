@@ -7,4 +7,4 @@ Welcome to the ProjectSWG Launchpad wiki!
 2. cancel_button
 3. setup_button
 4. play_button
-5, update_button
+5. update_button
